@@ -5,7 +5,9 @@ function App() {
 
   return (
     <>
-  
+    <Count />
+    <Count />
+    <Count /> 
     </>
   )
 }
